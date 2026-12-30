@@ -1,0 +1,377 @@
+[
+  {
+    "n": 25,
+    "id": "C4",
+    "ko": "도",
+    "en": "C4",
+    "written_midi": 60,
+    "sounding_midi": 53,
+    "clef": "treble",
+    "basic": "0",
+    "alts": [
+      "T"
+    ],
+    "slightly_high": false,
+    "svg": "svg/C4.svg",
+    "png": "png/C4.png"
+  },
+  {
+    "n": 26,
+    "id": "Cs4",
+    "ko": "도♯·레♭",
+    "en": "C♯4·D♭4",
+    "written_midi": 61,
+    "sounding_midi": 54,
+    "clef": "treble",
+    "basic": "12",
+    "alts": [
+      "T23"
+    ],
+    "slightly_high": false,
+    "svg": "svg/Cs4.svg",
+    "png": "png/Cs4.png"
+  },
+  {
+    "n": 27,
+    "id": "D4",
+    "ko": "레",
+    "en": "D4",
+    "written_midi": 62,
+    "sounding_midi": 55,
+    "clef": "treble",
+    "basic": "1",
+    "alts": [
+      "T12"
+    ],
+    "slightly_high": false,
+    "svg": "svg/D4.svg",
+    "png": "png/D4.png"
+  },
+  {
+    "n": 28,
+    "id": "Ds4",
+    "ko": "레♯·미♭",
+    "en": "D♯4·E♭4",
+    "written_midi": 63,
+    "sounding_midi": 56,
+    "clef": "treble",
+    "basic": "2",
+    "alts": [
+      "T1"
+    ],
+    "slightly_high": false,
+    "svg": "svg/Ds4.svg",
+    "png": "png/Ds4.png"
+  },
+  {
+    "n": 29,
+    "id": "E4",
+    "ko": "미",
+    "en": "E4",
+    "written_midi": 64,
+    "sounding_midi": 57,
+    "clef": "treble",
+    "basic": "0",
+    "alts": [
+      "T2"
+    ],
+    "slightly_high": false,
+    "svg": "svg/E4.svg",
+    "png": "png/E4.png"
+  },
+  {
+    "n": 30,
+    "id": "F4",
+    "ko": "파",
+    "en": "F4",
+    "written_midi": 65,
+    "sounding_midi": 58,
+    "clef": "treble",
+    "basic": "1",
+    "alts": [
+      "T"
+    ],
+    "slightly_high": false,
+    "svg": "svg/F4.svg",
+    "png": "png/F4.png"
+  },
+  {
+    "n": 31,
+    "id": "Fs4",
+    "ko": "파♯·솔♭",
+    "en": "F♯4·G♭4",
+    "written_midi": 66,
+    "sounding_midi": 59,
+    "clef": "treble",
+    "basic": "2",
+    "alts": [
+      "T12"
+    ],
+    "slightly_high": false,
+    "svg": "svg/Fs4.svg",
+    "png": "png/Fs4.png"
+  },
+  {
+    "n": 32,
+    "id": "G4",
+    "ko": "솔",
+    "en": "G4",
+    "written_midi": 67,
+    "sounding_midi": 60,
+    "clef": "treble",
+    "basic": "0",
+    "alts": [
+      "T1"
+    ],
+    "slightly_high": false,
+    "svg": "svg/G4.svg",
+    "png": "png/G4.png"
+  },
+  {
+    "n": 33,
+    "id": "Gs4",
+    "ko": "솔♯·라♭",
+    "en": "G♯4·A♭4",
+    "written_midi": 68,
+    "sounding_midi": 61,
+    "clef": "treble",
+    "basic": "23",
+    "alts": [
+      "T23"
+    ],
+    "slightly_high": false,
+    "svg": "svg/Gs4.svg",
+    "png": "png/Gs4.png"
+  },
+  {
+    "n": 34,
+    "id": "A4",
+    "ko": "라",
+    "en": "A4",
+    "written_midi": 69,
+    "sounding_midi": 62,
+    "clef": "treble",
+    "basic": "T12",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/A4.svg",
+    "png": "png/A4.png"
+  },
+  {
+    "n": 35,
+    "id": "As4",
+    "ko": "라♯·시♭",
+    "en": "A♯4·B♭4",
+    "written_midi": 70,
+    "sounding_midi": 63,
+    "clef": "treble",
+    "basic": "T1",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/As4.svg",
+    "png": "png/As4.png"
+  },
+  {
+    "n": 36,
+    "id": "B4",
+    "ko": "시",
+    "en": "B4",
+    "written_midi": 71,
+    "sounding_midi": 64,
+    "clef": "treble",
+    "basic": "T2",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/B4.svg",
+    "png": "png/B4.png"
+  },
+  {
+    "n": 37,
+    "id": "C5",
+    "ko": "도",
+    "en": "C5",
+    "written_midi": 72,
+    "sounding_midi": 65,
+    "clef": "treble",
+    "basic": "T",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/C5.svg",
+    "png": "png/C5.png"
+  },
+  {
+    "n": 38,
+    "id": "Cs5",
+    "ko": "도♯·레♭",
+    "en": "C♯5·D♭5",
+    "written_midi": 73,
+    "sounding_midi": 66,
+    "clef": "treble",
+    "basic": "T23",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/Cs5.svg",
+    "png": "png/Cs5.png"
+  },
+  {
+    "n": 39,
+    "id": "D5",
+    "ko": "레",
+    "en": "D5",
+    "written_midi": 74,
+    "sounding_midi": 67,
+    "clef": "treble",
+    "basic": "T12",
+    "alts": [
+      "T3"
+    ],
+    "slightly_high": false,
+    "svg": "svg/D5.svg",
+    "png": "png/D5.png"
+  },
+  {
+    "n": 40,
+    "id": "Ds5",
+    "ko": "레♯·미♭",
+    "en": "D♯5·E♭5",
+    "written_midi": 75,
+    "sounding_midi": 68,
+    "clef": "treble",
+    "basic": "T1",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/Ds5.svg",
+    "png": "png/Ds5.png"
+  },
+  {
+    "n": 41,
+    "id": "E5",
+    "ko": "미",
+    "en": "E5",
+    "written_midi": 76,
+    "sounding_midi": 69,
+    "clef": "treble",
+    "basic": "T2",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/E5.svg",
+    "png": "png/E5.png"
+  },
+  {
+    "n": 42,
+    "id": "F5",
+    "ko": "파",
+    "en": "F5",
+    "written_midi": 77,
+    "sounding_midi": 70,
+    "clef": "treble",
+    "basic": "T",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/F5.svg",
+    "png": "png/F5.png"
+  },
+  {
+    "n": 43,
+    "id": "Fs5",
+    "ko": "파♯·솔♭",
+    "en": "F♯5·G♭5",
+    "written_midi": 78,
+    "sounding_midi": 71,
+    "clef": "treble",
+    "basic": "T2",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/Fs5.svg",
+    "png": "png/Fs5.png"
+  },
+  {
+    "n": 44,
+    "id": "G5",
+    "ko": "솔",
+    "en": "G5",
+    "written_midi": 79,
+    "sounding_midi": 72,
+    "clef": "treble",
+    "basic": "T",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/G5.svg",
+    "png": "png/G5.png"
+  },
+  {
+    "n": 45,
+    "id": "Gs5",
+    "ko": "솔♯·라♭",
+    "en": "G♯5·A♭5",
+    "written_midi": 80,
+    "sounding_midi": 73,
+    "clef": "treble",
+    "basic": "T23",
+    "alts": [
+      "T2"
+    ],
+    "slightly_high": false,
+    "svg": "svg/Gs5.svg",
+    "png": "png/Gs5.png"
+  },
+  {
+    "n": 46,
+    "id": "A5",
+    "ko": "라",
+    "en": "A5",
+    "written_midi": 81,
+    "sounding_midi": 74,
+    "clef": "treble",
+    "basic": "T12",
+    "alts": [
+      "T3",
+      "T"
+    ],
+    "slightly_high": false,
+    "svg": "svg/A5.svg",
+    "png": "png/A5.png"
+  },
+  {
+    "n": 47,
+    "id": "As5",
+    "ko": "라♯·시♭",
+    "en": "A♯5·B♭5",
+    "written_midi": 82,
+    "sounding_midi": 75,
+    "clef": "treble",
+    "basic": "T1",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/As5.svg",
+    "png": "png/As5.png"
+  },
+  {
+    "n": 48,
+    "id": "B5",
+    "ko": "시",
+    "en": "B5",
+    "written_midi": 83,
+    "sounding_midi": 76,
+    "clef": "treble",
+    "basic": "T2",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/B5.svg",
+    "png": "png/B5.png"
+  },
+  {
+    "n": 49,
+    "id": "C6",
+    "ko": "도",
+    "en": "C6",
+    "written_midi": 84,
+    "sounding_midi": 77,
+    "clef": "treble",
+    "basic": "T",
+    "alts": [],
+    "slightly_high": false,
+    "svg": "svg/C6.svg",
+    "png": "png/C6.png"
+  }
+]

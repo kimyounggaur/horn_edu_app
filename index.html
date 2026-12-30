@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f6fc">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232959dc'/%3E%3Ctext x='5' y='25' fill='white' font-size='24'%3E%E2%99%AB%3C/text%3E%3C/svg%3E">
+  <title>호른 운지법 배우기</title>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="brand-icon" viewBox="0 0 44 44" aria-hidden="true">
+        <defs><linearGradient id="logo" x2=".8" y2="1"><stop stop-color="#5487ff"/><stop offset="1" stop-color="#214ed0"/></linearGradient></defs>
+        <rect width="44" height="44" rx="13" fill="url(#logo)"/>
+        <g fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m10 8 15 2a11 11 0 1 1-12 10c.4-4.7 4-7.2 8.4-6.6l4 .5a7 7 0 1 1-8 6.3c.4-4.6 7.3-4.4 7 0-.3 3.6-5.4 4-9 3.6M9 6l-.6 4"/>
+          <path fill="white" stroke-width="1.2" d="M17 22c-2.4 3-6 4.6-11 5l6.3 9c1.5-5.3 3.5-8.5 8.2-10.9Z"/>
+        </g>
+      </svg>
+      <h1>호른 운지법 배우기</h1>
+    </div>
+    <div class="nav">
+      <button id="audioToggle" aria-label="음 선택 시 자동 재생" aria-pressed="true"><i data-icon="Volume2"></i><span>소리 켜짐</span></button>
+      <button id="keys" aria-label="단축키 안내"><i data-icon="Keyboard"></i><span>단축키</span></button>
+      <button id="help" aria-label="학습 도움말"><i data-icon="CircleHelp"></i><span>도움말</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="workspace">
+  <section id="lesson" class="panel" aria-label="손가락과 레버">
+    <div class="scene-header">
+      <h2><i data-icon="Box"></i><span id="sceneTitle">3D 운지 보기</span></h2>
+      <div class="playback">
+        <button id="slow" aria-pressed="false"><i data-icon="Turtle"></i>느리게</button>
+        <button id="repeat"><i data-icon="RotateCcw"></i>다시 보기</button>
+      </div>
+    </div>
+    <div id="stage" data-mode="loading" data-view="left">
+      <div id="poster" class="crop" aria-hidden="true"><img alt="" draggable="false"></div>
+      <canvas id="scene" tabindex="0" aria-label="호른 3D 모델. 드래그하거나 방향키로 돌리고 더하기와 빼기로 확대, 축소합니다."></canvas>
+      <div class="markers" aria-hidden="true">
+        <span data-marker="T" hidden>T</span><span data-marker="1" hidden>1</span><span data-marker="2" hidden>2</span><span data-marker="3" hidden>3</span>
+      </div>
+      <span id="tube"><b></b><span></span></span>
+      <button id="expand" class="glass" aria-label="크게 보기" title="크게 보기"><i data-icon="Expand"></i></button>
+      <div id="cameraButtons" class="glass" role="group" aria-label="화면 조절">
+        <button id="zoomOut" aria-label="축소" title="축소"><i data-icon="Minus"></i></button>
+        <button id="zoomIn" aria-label="확대" title="확대"><i data-icon="Plus"></i></button>
+        <button id="recenter" aria-label="원래 각도로" title="원래 각도로"><i data-icon="Focus"></i></button>
+      </div>
+      <div id="stageInfo"><i data-icon="Rotate3d"></i><span>3D 준비 중</span></div>
+    </div>
+    <div id="views" role="group" aria-label="보는 각도">
+      <button data-view="left" aria-pressed="true"><span class="crop left"><img alt=""></span>왼손</button>
+      <button data-view="thumb" aria-pressed="false"><span class="crop thumb"><img alt=""></span>엄지</button>
+      <button data-view="right" aria-pressed="false"><span class="crop right"><img alt=""></span>오른손</button>
+      <button data-view="whole" aria-pressed="false"><span class="crop whole"><img alt=""></span>전체</button>
+    </div>
+    <div id="valves" role="group" aria-label="왼손 레버 상태"></div>
+    <div id="guidance"><i data-icon="Lightbulb"></i><strong id="cue" aria-live="polite"></strong></div>
+  </section>
+  <section class="panel" id="current" aria-label="지금 배울 음">
+    <div class="pitch-heading"><h2><i data-icon="Music2"></i>지금 배울 음</h2><span id="shortcut"></span></div>
+    <div class="pitch">
+      <div class="name" aria-live="polite" aria-atomic="true">
+        <div><strong id="sol"></strong><b id="pitchId"></b></div>
+        <p><span id="flat"></span>실음 <b id="actual"></b></p>
+      </div>
+      <div id="staff"></div>
+      <button id="listen"><i data-icon="AudioLines"></i><span>소리 듣기</span></button>
+    </div>
+    <div id="compare"><span>같은 운지</span><div id="related"></div></div>
+  </section>
+  <section id="pad" class="panel" aria-label="음 선택">
+    <div class="pad-heading"><h2><i data-icon="LayoutGrid"></i>음 선택</h2><span id="range"></span></div>
+    <div id="groups" aria-label="음역 선택" role="group"></div>
+    <div id="notes" aria-label="계이름 선택" role="group"></div>
+  </section>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle">
+  <div class="dialog-header"><h2 id="dialogTitle"></h2><button id="close" aria-label="닫기"><i data-icon="X"></i></button></div>
+  <section id="keyContent">
+    <dl>
+      <dt>낮은 음</dt><dd><kbd>Ctrl</kbd> + <kbd>1~8</kbd><small>도 C4 부터 도 C5</small></dd>
+      <dt>높은 음</dt><dd><kbd>Shift</kbd> + <kbd>1~8</kbd><small>도 C5 부터 도 C6</small></dd>
+      <dt>반음</dt><dd><kbd>Alt</kbd> + <kbd>1~5</kbd><small>도♯4 · 레♯4 · 파♯4 · 솔♯4 · 라♯4</small></dd>
+      <dt>높은 반음</dt><dd><kbd>Alt</kbd> + <kbd>6~9, 0</kbd><small>도♯5 · 레♯5 · 파♯5 · 솔♯5 · 라♯5</small></dd>
+      <dt>음 선택 중</dt><dd><kbd>←</kbd> <kbd>→</kbd> 이전 음 · 다음 음</dd>
+      <dt>모델 선택 중</dt><dd><kbd>방향키</kbd> 회전　<kbd>+</kbd> <kbd>−</kbd> 확대 · 축소</dd>
+    </dl>
+    <p>브라우저가 단축키로 탭을 바꾸면, 음역을 먼저 선택하고 숫자만 누르세요. 반음의 마지막 숫자는 0이에요.</p>
+  </section>
+  <section id="helpContent">
+    <h3>손끝을 레버 위에 올려 보세요</h3>
+    <p>검지·중지·약지는 1·2·3번, 엄지는 T 레버에 둬요. 누르지 않는 손가락도 가볍게 얹어 두세요.</p>
+    <p><b class="blue">F관</b>에서는 엄지 레버를 누르지 않아요. <b class="orange">B♭관</b>으로 바꾸려면 엄지 레버를 눌러요.</p>
+    <h3>도 · 미 · 솔을 차례로 들어 보세요</h3>
+    <p>세 음 모두 레버를 누르지 않아요. 먼저 목표음을 흥얼거리고, 손을 그대로 둔 채 입술의 진동과 공기 흐름을 조절해 음높이를 바꿔 보세요.</p>
+    <h3>악보와 실제 소리</h3>
+    <p>F조 호른의 악보보다 실제 소리는 완전5도 낮아요. 악보의 가온 도(C4)는 파(F3)로 들려요. 도♯과 레♭처럼 소리가 같은 음은 하나의 버튼으로 골라요.</p>
+    <p>드래그로 악기를 회전하고 두 손가락으로 확대해 보세요. ‘다시 보기’는 마지막 두 음의 변화를 보여줘요.</p>
+    <label><input type="checkbox" id="labelSwitch" checked> 3D 레버 번호 표시</label>
+    <label><input type="checkbox" id="reduced"> 모션 줄이기</label>
+    <div class="credit">야마하 F/B♭ 더블 호른 기본 운지 · 합성 연습음<br><a id="licenses" download="호른-라이선스.txt">모델 및 소프트웨어 라이선스</a></div>
+  </section>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

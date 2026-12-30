@@ -1,0 +1,9 @@
+node_modules/
+dist/
+offline/
+test-results/
+.vite/
+.vercel/
+.env.local
+.env.*.local
+.DS_Store
